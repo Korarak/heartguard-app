@@ -18,7 +18,7 @@ def load_data():
     - Drop duplicates
     - Filter physiological outliers (BMI 10-80, Sleep 1-24)
     """
-    df = pd.read_csv(r'd:\ai-skill\5_heart_2020.csv')
+    df = pd.read_csv('5_heart_2020.csv')
     
     # Cleaning (Level 3 Standard)
     df = df.drop_duplicates()
